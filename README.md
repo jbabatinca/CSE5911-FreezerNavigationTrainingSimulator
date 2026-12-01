@@ -32,7 +32,7 @@ freezer. Press `Ctrl+C` to stop the server when you’re done.
 
 ![Freeze Tag Tutorial Mode showing a sample-location question, color-coded racks, and an expanded 9 × 9 sample grid](docs/screenshots/freeze-tag-tutorial.png)
 
-## Using Freeze Tag
+## Using Freeze Tag 
 
 ### Student Worker
 
